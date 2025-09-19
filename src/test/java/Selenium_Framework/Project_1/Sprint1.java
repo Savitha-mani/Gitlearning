@@ -11,6 +11,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.Assert;
 
 public class Sprint1 {
 
@@ -46,10 +47,17 @@ public class Sprint1 {
 		}	
 		WebElement cart=driver.findElement(By.cssSelector("button[routerlink*='/dashboard/cart']"));
 		cart.click();
+		List<WebElement> selectedProducts=driver.findElements(By.xpath("//div[contains(@class,'cart')]//ul//h3"));
+		List<String> cartProductNames = new ArrayList<>();
+		for(WebElement selectedProduct : selectedProducts) {
+			cartProductNames.add(selectedProduct.getText());
+		}
+		Assert.assertTrue(cartProductNames.containsAll(itemsToAdd), "Not all products were added in cart");
 		WebElement checkout=driver.findElement(By.xpath("//button[contains(text(),'Checkout')]"));
 		JavascriptExecutor js=(JavascriptExecutor)driver;
 		js.executeScript("arguments[0].scrollIntoView(true);",checkout);
 		checkout.click();
+		
 				
 	}
 
