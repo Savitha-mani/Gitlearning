@@ -57,6 +57,7 @@ public class Sprint1 {
 		JavascriptExecutor js=(JavascriptExecutor)driver;
 		js.executeScript("arguments[0].scrollIntoView(true);",checkout);
 		checkout.click();
+		//checkout from the cartsdsarwewrwewetwetwr
 		
 				
 	}
