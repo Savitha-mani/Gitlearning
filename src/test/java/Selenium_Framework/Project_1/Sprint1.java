@@ -10,7 +10,9 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import static org.openqa.selenium.support.locators.RelativeLocator.with;
 import org.testng.Assert;
 
 public class Sprint1 {
@@ -57,6 +59,43 @@ public class Sprint1 {
 		JavascriptExecutor js=(JavascriptExecutor)driver;
 		js.executeScript("arguments[0].scrollIntoView(true);",checkout);
 		checkout.click();
+		WebElement creditcard=driver.findElement(By.xpath("//div[text()='Credit Card Number ']"));
+		WebElement creditcardnumber=driver.findElement(with(By.tagName("input")).below(creditcard));
+		creditcardnumber.clear();
+		creditcardnumber.sendKeys("1234567890");
+		WebElement month= driver.findElement(By.xpath("//select[position()=1]"));
+		Select select= new Select(month);
+		select.selectByVisibleText("06");
+		WebElement date=driver.findElement(By.xpath("//select[position()=2]"));
+		Select select1= new Select(date);
+		select1.selectByVisibleText("14");
+		WebElement cvv=driver.findElement(By.xpath("//div[contains(text(),'CVV Code')]"));
+		WebElement cvvcode=driver.findElement(with(By.tagName("input")).below(cvv));
+		cvvcode.sendKeys("133");
+		WebElement selectcountry=driver.findElement(By.cssSelector("input[placeholder*='Select Country']"));
+		selectcountry.sendKeys("India");
+		wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".ta-results")));
+		List<WebElement>countries=driver.findElements(By.xpath("//section[@class='ta-results list-group ng-star-inserted']//button//span"));
+		for(WebElement country :countries) {
+			
+			if(country.getText().trim().equalsIgnoreCase("India")) {
+			System.out.println(country.getText().trim());
+			wait.until(ExpectedConditions.elementToBeClickable(country));
+			country.click();
+			break;
+			}
+		}
+		
+		//wait.until(ExpectedConditions.invisibilityOfElementLocated(By.cssSelector(".ta-backdrop")));
+		WebElement Placeorder=driver.findElement(By.xpath("//a[normalize-space()='Place Order']"));
+		Placeorder.click();
+		List<WebElement> orderids=driver.findElements(By.xpath("//tr[@class='ng-star-inserted']"));
+		List<String> orderidList=new ArrayList<>();
+		for(WebElement orderid: orderids) {
+			orderidList.add(orderid.getText());
+		}
+		System.out.println(orderidList);
+		
 		
 				
 	}
