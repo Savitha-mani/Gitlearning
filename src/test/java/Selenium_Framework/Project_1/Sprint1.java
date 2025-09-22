@@ -59,6 +59,7 @@ public class Sprint1 {
 		JavascriptExecutor js=(JavascriptExecutor)driver;
 		js.executeScript("arguments[0].scrollIntoView(true);",checkout);
 		checkout.click();
+		//checkout from the cartsdsarwewrwewetwetwr
 		WebElement creditcard=driver.findElement(By.xpath("//div[text()='Credit Card Number ']"));
 		WebElement creditcardnumber=driver.findElement(with(By.tagName("input")).below(creditcard));
 		creditcardnumber.clear();
