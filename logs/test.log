@@ -1,0 +1,23 @@
+2025-09-24 01:47:36 INFO  LandingPage:31 - Attempting login with email: yaazhinijagan@gmail.com
+2025-09-24 01:47:40 INFO  LandingPage:35 - Clicking login button
+2025-09-24 02:28:00 INFO  LandingPage:31 - Attempting login with email: yaazhinijagan@gmail.com
+2025-09-24 02:28:01 INFO  LandingPage:35 - Clicking login button
+2025-09-24 02:28:01 INFO  ProductPage:31 - Products listed
+2025-09-24 02:28:02 INFO  ProductPage:38 - The added ProductsZARA COAT 3
+2025-09-24 02:28:02 INFO  ProductPage:41 - Click Cart button
+2025-09-24 02:30:11 INFO  LandingPage:31 - Attempting login with email: yaazhinijagan@gmail.com
+2025-09-24 02:30:11 INFO  LandingPage:35 - Clicking login button
+2025-09-24 02:30:12 INFO  ProductPage:31 - Products listed[[[ChromeDriver: chrome on windows (8b9d968c66f306ec8580b1640ac02288)] -> css selector: div.card-body], [[ChromeDriver: chrome on windows (8b9d968c66f306ec8580b1640ac02288)] -> css selector: div.card-body], [[ChromeDriver: chrome on windows (8b9d968c66f306ec8580b1640ac02288)] -> css selector: div.card-body]]
+2025-09-24 02:30:12 INFO  ProductPage:38 - The added ProductsZARA COAT 3
+2025-09-24 02:30:13 INFO  ProductPage:41 - Click Cart button
+2025-09-24 02:33:11 INFO  LandingPage:31 - Attempting login with email: yaazhinijagan@gmail.com
+2025-09-24 02:33:32 INFO  LandingPage:31 - Attempting login with email: yaazhinijagan@gmail.com
+2025-09-24 02:33:32 INFO  LandingPage:35 - Clicking login button
+2025-09-24 02:33:33 INFO  ProductPage:31 - Products listed[[[ChromeDriver: chrome on windows (50d48a739714166723c8237665035a3c)] -> css selector: div.card-body], [[ChromeDriver: chrome on windows (50d48a739714166723c8237665035a3c)] -> css selector: div.card-body], [[ChromeDriver: chrome on windows (50d48a739714166723c8237665035a3c)] -> css selector: div.card-body]]
+2025-09-24 02:33:33 INFO  ProductPage:38 - The added ProductsZARA COAT 3
+2025-09-24 02:33:33 INFO  ProductPage:41 - Click Cart button
+2025-09-24 02:33:41 INFO  ProductPage:47 - Added to cart: ZARA COAT 3
+2025-09-24 02:33:41 INFO  ProductPage:38 - The added ProductsADIDAS ORIGINAL
+2025-09-24 02:33:41 INFO  ProductPage:41 - Click Cart button
+2025-09-24 02:33:49 INFO  ProductPage:47 - Added to cart: ADIDAS ORIGINAL
+2025-09-24 02:33:49 INFO  ProductPage:38 - The added ProductsIPHONE 13 PRO

@@ -15,6 +15,9 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import static org.openqa.selenium.support.locators.RelativeLocator.with;
 import org.testng.Assert;
 
+import Selenium_Framwork.Project_1.PageObjects.LandingPage;
+import Selenium_Framwork.Project_1.PageObjects.ProductPage;
+
 public class Sprint1 {
 
 	public static void main(String[] args) {
@@ -27,13 +30,12 @@ public class Sprint1 {
 		itemsToAdd.add("ADIDAS ORIGINAL");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		driver.get("https://rahulshettyacademy.com/client");
-		WebElement Email=driver.findElement(By.id("userEmail"));
-		Email.sendKeys("yaazhinijagan@gmail.com");
-		WebElement password=driver.findElement(By.id("userPassword"));
-		password.sendKeys("Savi@123");
-		WebElement login=driver.findElement(By.id("login"));
-		login.click();
-		List<WebElement> products=driver.findElements(By.cssSelector("div.card-body"));
+		LandingPage landingpage=new LandingPage(driver);
+		landingpage.Login();
+		ProductPage productpage=new ProductPage(driver);
+		productpage.getProductName(itemsToAdd);
+		
+		/*List<WebElement> products=driver.findElements(By.cssSelector("div.card-body"));
 		for(WebElement product: products) {
 			//productList.add(ele.getText());
 			String productName=product.findElement(By.cssSelector("h5")).getText();
@@ -46,7 +48,7 @@ public class Sprint1 {
 		        wait.until(ExpectedConditions.invisibilityOfElementLocated(By.cssSelector(".ngx-spinner-overlay")));
 		        System.out.println("Added to cart: " + productName);
 		    }
-		}	
+		}	*/
 		WebElement cart=driver.findElement(By.cssSelector("button[routerlink*='/dashboard/cart']"));
 		cart.click();
 		List<WebElement> selectedProducts=driver.findElements(By.xpath("//div[contains(@class,'cart')]//ul//h3"));
@@ -97,7 +99,9 @@ public class Sprint1 {
 		}
 		System.out.println(orderidList);
 		
+		
 				
 	}
 
 }
+
