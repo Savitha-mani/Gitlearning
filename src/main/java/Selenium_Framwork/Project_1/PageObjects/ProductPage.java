@@ -17,6 +17,8 @@ public class ProductPage extends AbstractComponent {
 	WebDriver driver;
 	@FindBy(css="div.card-body")
 	List<WebElement> products;
+	@FindBy(css="button[routerlink*='/dashboard/cart']")
+	WebElement cart;
 	By pdct=By.cssSelector("h5");
 	By button=By.tagName("button");
 	By productAddedMessage=By.cssSelector("div[aria-label='Product Added To Cart']");
@@ -48,4 +50,10 @@ public class ProductPage extends AbstractComponent {
 		    }
 		}	
 	}
+	
+	public void gotoCart() {
+		cart.click();
+	}
+	
+	
 }

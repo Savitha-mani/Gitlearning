@@ -36,4 +36,8 @@ public class LandingPage {
 		login.click();
 		
 	}
+	
+	public void gotoUrl() {
+		driver.get("https://rahulshettyacademy.com/client");
+	}
 }
